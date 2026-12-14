@@ -7,3 +7,6 @@ dist/
 venv/
 .env
 .DS_Store
+.venv/
+.pytest_cache/
+.ruff_cache/
